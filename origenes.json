@@ -83,7 +83,7 @@
     "url_portada": "https://hablar.s3.us-east-1.amazonaws.com/portadas/nihongo-hanasou.jpeg",
     "version_portada": "v1"
   },
-    {
+  {
     "id": "sayas-radio",
     "titulo": "SAYAS Japanese Lesson",
     "subtitulo": "Podcast de vida diaria",
@@ -95,7 +95,7 @@
     "url_portada": "https://hablar.s3.us-east-1.amazonaws.com/portadas/sayas.jpeg",
     "version_portada": "v1"
   },
-    {
+  {
     "id": "okkei-japanese",
     "titulo": "Okkei Japanese",
     "subtitulo": "Podcast de vida diaria",
