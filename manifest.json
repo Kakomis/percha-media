@@ -9093,5 +9093,55 @@
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/%239.mp3",
     "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/%239.srt"
+  },
+  {
+    "id": 144,
+    "origenId": "okkei-japanese",
+    "titulo": "#101",
+    "categoria": "shadowing_srt",
+    "orden": 144,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/%23101.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/%23101.srt"
+  },
+  {
+    "id": 145,
+    "origenId": "okkei-japanese",
+    "titulo": "#103",
+    "categoria": "shadowing_srt",
+    "orden": 145,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/%23103.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/%23103.srt"
+  },
+  {
+    "id": 146,
+    "origenId": "okkei-japanese",
+    "titulo": "#108",
+    "categoria": "shadowing_srt",
+    "orden": 146,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/%23108.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/%23108.srt"
+  },
+  {
+    "id": 147,
+    "origenId": "okkei-japanese",
+    "titulo": "#110",
+    "categoria": "shadowing_srt",
+    "orden": 147,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/%23110.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/%23110.srt"
+  },
+  {
+    "id": 148,
+    "origenId": "okkei-japanese",
+    "titulo": "#112",
+    "categoria": "shadowing_srt",
+    "orden": 148,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/%23112.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/%23112.srt"
   }
 ]
