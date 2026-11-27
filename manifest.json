@@ -9033,5 +9033,35 @@
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/eyelash-salon-b.mp3",
     "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/eyelash-salon-b.srt"
+  },
+  {
+    "id": 138,
+    "origenId": "miku-sensei",
+    "titulo": "Estar motivado",
+    "categoria": "shadowing_srt",
+    "orden": 138,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/stay-motivated.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/stay-motivated.srt"
+  },
+  {
+    "id": 139,
+    "origenId": "miku-sensei",
+    "titulo": "Vivir con un vagabundo",
+    "categoria": "shadowing_srt",
+    "orden": 139,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/lived-with-a-homeless.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/lived-with-a-homeless.srt"
+  },
+  {
+    "id": 140,
+    "origenId": "miku-sensei",
+    "titulo": "Vida loca",
+    "categoria": "shadowing_srt",
+    "orden": 140,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/crazy-life-story.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/crazy-life-story.srt"
   }
 ]
