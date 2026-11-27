@@ -9071,8 +9071,8 @@
     "categoria": "shadowing_srt",
     "orden": 141,
     "version": "v1",
-    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/#7.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/#7.srt"
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/%237.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/%237.srt"
   },
   {
     "id": 142,
@@ -9081,8 +9081,8 @@
     "categoria": "shadowing_srt",
     "orden": 142,
     "version": "v1",
-    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/#8.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/#8.srt"
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/%238.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/%238.srt"
   },
   {
     "id": 143,
@@ -9091,7 +9091,7 @@
     "categoria": "shadowing_srt",
     "orden": 143,
     "version": "v1",
-    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/#9.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/#9.srt"
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/%239.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/%239.srt"
   }
 ]
