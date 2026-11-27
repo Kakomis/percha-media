@@ -9063,5 +9063,34 @@
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/crazy-life-story.mp3",
     "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/crazy-life-story.srt"
+  },
+  {
+    "origenId": "sayas-radio",
+    "titulo": "#7",
+    "categoria": "shadowing_srt",
+    "orden": 141,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/#7.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/#7.srt"
+  },
+  {
+    "id": 142,
+    "origenId": "sayas-radio",
+    "titulo": "#8",
+    "categoria": "shadowing_srt",
+    "orden": 142,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/#8.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/#8.srt"
+  },
+  {
+    "id": 143,
+    "origenId": "sayas-radio",
+    "titulo": "#9",
+    "categoria": "shadowing_srt",
+    "orden": 143,
+    "version": "v1",
+    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/#9.mp3",
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/#9.srt"
   }
 ]

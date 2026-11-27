@@ -82,5 +82,29 @@
     "color_fin": "#4A2410",
     "url_portada": "https://hablar.s3.us-east-1.amazonaws.com/portadas/nihongo-hanasou.jpeg",
     "version_portada": "v1"
+  },
+    {
+    "id": "sayas-radio",
+    "titulo": "SAYAS Japanese Lesson",
+    "subtitulo": "Podcast de vida diaria",
+    "tipo": "Podcast",
+    "orden": 8,
+    "kanji": "言",
+    "color": "#1E4A44",
+    "color_fin": "#102E2A",
+    "url_portada": "https://hablar.s3.us-east-1.amazonaws.com/portadas/sayas.jpeg",
+    "version_portada": "v1"
+  },
+    {
+    "id": "okkei-japanese",
+    "titulo": "Okkei Japanese",
+    "subtitulo": "Podcast de vida diaria",
+    "tipo": "Podcast",
+    "orden": 9,
+    "kanji": "言",
+    "color": "#1E4A44",
+    "color_fin": "#102E2A",
+    "url_portada": "https://hablar.s3.us-east-1.amazonaws.com/portadas/okkei.png",
+    "version_portada": "v1"
   }
 ]
