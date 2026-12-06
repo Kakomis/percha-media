@@ -8975,36 +8975,6 @@
     "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/yurugengo-478.srt"
   },
   {
-    "id": 132,
-    "origenId": "botw",
-    "titulo": "El principio",
-    "categoria": "shadowing_srt",
-    "orden": 132,
-    "version": "v1",
-    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/botw_beginning.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/botw_beginning.srt"
-  },
-  {
-    "id": 133,
-    "origenId": "botw",
-    "titulo": "Un mundo abierto",
-    "categoria": "shadowing_srt",
-    "orden": 133,
-    "version": "v1",
-    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/botw_open-air.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/botw_open-air.srt"
-  },
-  {
-    "id": 134,
-    "origenId": "botw",
-    "titulo": "Historia y personajes",
-    "categoria": "shadowing_srt",
-    "orden": 134,
-    "version": "v1",
-    "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/botw_story.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/botw_story.srt"
-  },
-  {
     "id": 135,
     "origenId": "miku-sensei",
     "titulo": "Cómo llegar a dominar el japonés de verdad",
