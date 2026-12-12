@@ -8362,7 +8362,9 @@
     "orden": 67,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S01-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S01-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S01-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/02+Track+2.mp3",
+    "pregunta_primera_escucha": "写真を見ながら、兄と妹が話しています。兄のガールフレンドはどの人ですか。"
   },
   {
     "id": 68,
@@ -8372,7 +8374,9 @@
     "orden": 68,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S01-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S01-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S01-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/03+Track+3.mp3",
+    "pregunta_primera_escucha": "学生は駅員に呼び止められました。それはどうしてですか。駅員は学生に何をさせましたか。"
   },
   {
     "id": 69,
@@ -8382,7 +8386,9 @@
     "orden": 69,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S02-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S02-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S02-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/04+Track+4.mp3",
+    "pregunta_primera_escucha": "新幹線の中で、男の人がとなりに座っている人に話しています。男の人は何を頼みしたか。男の人はちゃんと降りることができましたか。"
   },
   {
     "id": 70,
@@ -8392,7 +8398,9 @@
     "orden": 70,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S02-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S02-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S02-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/05+Track+5.mp3",
+    "pregunta_primera_escucha": "夜遅く、女子高生が交番へいきました。何をたのみましたか。そこから彼女の家までタクシーでいくらぐらいかかりますか。"
   },
   {
     "id": 71,
@@ -8402,7 +8410,9 @@
     "orden": 71,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S03-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S03-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S03-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/06+Track+6.mp3",
+    "pregunta_primera_escucha": "男の人はガールフレンドをダンスに誘いました。女の人は行くことにしましたか。また、ダンスの服は借りることにしましたか、買うことにしましたか。"
   },
   {
     "id": 72,
@@ -8412,7 +8422,9 @@
     "orden": 72,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S03-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S03-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S03-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/07+Track+7.mp3",
+    "pregunta_primera_escucha": "女の人はどんな家に住みたいと思っていますか。女の人はご主人のために何をしてあげるつもりですか。"
   },
   {
     "id": 73,
@@ -8422,7 +8434,9 @@
     "orden": 73,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S04-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S04-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S04-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/08+Track+8.mp3",
+    "pregunta_primera_escucha": "二人はテレビ番組について話しています。どんな番組を見ることにしましたか。"
   },
   {
     "id": 74,
@@ -8432,7 +8446,9 @@
     "orden": 74,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S04-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S04-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S04-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/09+Track+9.mp3",
+    "pregunta_primera_escucha": "息子は結婚式のことについて父に話しました。息子はどこで結婚式をあげるつもりですか。父は賛成してくれましたか。"
   },
   {
     "id": 75,
@@ -8442,7 +8458,9 @@
     "orden": 75,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S05-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S05-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S05-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/10+Track+10.mp3",
+    "pregunta_primera_escucha": "母と子が話しています。子供は何と何をさがしているのですか。"
   },
   {
     "id": 76,
@@ -8452,7 +8470,9 @@
     "orden": 76,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S05-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S05-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S05-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/11+Track+11.mp3",
+    "pregunta_primera_escucha": "夫と妻が話しています。妻は怒っているようです。それはどうしてですか。"
   },
   {
     "id": 77,
@@ -8462,7 +8482,9 @@
     "orden": 77,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S06-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S06-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S06-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/12+Track+12.mp3",
+    "pregunta_primera_escucha": "男の人は何に困っているのですか。"
   },
   {
     "id": 78,
@@ -8472,7 +8494,9 @@
     "orden": 78,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S06-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S06-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S06-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/13+Track+13.mp3",
+    "pregunta_primera_escucha": "女の人が警官と話しています。女の人は何をとられたのですか。"
   },
   {
     "id": 79,
@@ -8482,7 +8506,9 @@
     "orden": 79,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S07-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S07-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S07-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/14+Track+14.mp3",
+    "pregunta_primera_escucha": "二人は駅へ行きました。そこで、男の人は何と何を買うことにしましたか。"
   },
   {
     "id": 80,
@@ -8492,7 +8518,9 @@
     "orden": 80,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S07-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S07-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S07-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/15+Track+15.mp3",
+    "pregunta_primera_escucha": "女の人はどうして怒ってしまったのですか。"
   },
   {
     "id": 81,
@@ -8502,7 +8530,9 @@
     "orden": 81,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S08-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S08-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S08-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/16+Track+16.mp3",
+    "pregunta_primera_escucha": "男の人の携帯電話はどこへ行ってしまったのですか。"
   },
   {
     "id": 82,
@@ -8512,7 +8542,9 @@
     "orden": 82,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S08-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S08-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S08-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/17+Track+17.mp3",
+    "pregunta_primera_escucha": "社員は部長に何を相談しているのですか。"
   },
   {
     "id": 83,
@@ -8522,7 +8554,9 @@
     "orden": 83,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S09-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S09-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S09-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/18+Track+18.mp3",
+    "pregunta_primera_escucha": "女の人はお見舞いに行きました。何を持っていきましたか。"
   },
   {
     "id": 84,
@@ -8532,7 +8566,9 @@
     "orden": 84,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S09-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S09-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S09-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/19+Track+19.mp3",
+    "pregunta_primera_escucha": "二人は会社の同僚です。今日はどこで晩ごはんを食べることになりましたか。"
   },
   {
     "id": 85,
@@ -8542,7 +8578,9 @@
     "orden": 85,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S10-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S10-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S10-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/20+Track+20.mp3",
+    "pregunta_primera_escucha": "留学生は友達と一緒にお好み焼き屋に行きました。味はどうでしたか。"
   },
   {
     "id": 86,
@@ -8552,7 +8590,9 @@
     "orden": 86,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S10-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S10-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S10-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/21+Track+21.mp3",
+    "pregunta_primera_escucha": "子供はどうして困っているのですか。"
   },
   {
     "id": 87,
@@ -8562,7 +8602,9 @@
     "orden": 87,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S11-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S11-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S11-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/22+Track+22.mp3",
+    "pregunta_primera_escucha": "男の人は何を手伝うことにしましたか。"
   },
   {
     "id": 88,
@@ -8572,7 +8614,9 @@
     "orden": 88,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S11-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S11-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S11-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/23+Track+23.mp3",
+    "pregunta_primera_escucha": "男の人は外国で何をしていましたか。その時困っていたことは何ですか。"
   },
   {
     "id": 89,
@@ -8582,7 +8626,9 @@
     "orden": 89,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S12-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S12-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S12-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/24+Track+24.mp3",
+    "pregunta_primera_escucha": "おばあさんは電車の中でどんな人に会いましたか。"
   },
   {
     "id": 90,
@@ -8592,7 +8638,9 @@
     "orden": 90,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S12-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S12-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S12-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/25+Track+25.mp3",
+    "pregunta_primera_escucha": "新婚旅行はどうだったと言っていますか。"
   },
   {
     "id": 91,
@@ -8602,7 +8650,9 @@
     "orden": 91,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S13-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S13-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S13-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/26+Track+26.mp3",
+    "pregunta_primera_escucha": "二人はいつ、どこで何をすることにしましたか。"
   },
   {
     "id": 92,
@@ -8612,7 +8662,9 @@
     "orden": 92,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S13-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S13-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S13-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/27+Track+27.mp3",
+    "pregunta_primera_escucha": "この学生はどこで何年ぐらい働くつもりですか。"
   },
   {
     "id": 93,
@@ -8622,7 +8674,9 @@
     "orden": 93,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S14-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S14-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S14-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/28+Track+28.mp3",
+    "pregunta_primera_escucha": "男の人は女の人にどんなことを頼みに来たのですか。"
   },
   {
     "id": 94,
@@ -8632,7 +8686,9 @@
     "orden": 94,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S14-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S14-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S14-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/29+Track+29.mp3",
+    "pregunta_primera_escucha": "女の人はパソコンの学校へ行って、どんなコースを申し込みましたか。"
   },
   {
     "id": 95,
@@ -8642,7 +8698,9 @@
     "orden": 95,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S15-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S15-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S15-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/30+Track+30.mp3",
+    "pregunta_primera_escucha": "男の人は旅行者へ相談にいきました。どんな旅行をすることにしましたか。そこへ行くには飛行機を乗りかえなければなりませんか。"
   },
   {
     "id": 96,
@@ -8652,7 +8710,9 @@
     "orden": 96,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S15-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S15-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S15-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/31+Track+31.mp3",
+    "pregunta_primera_escucha": "女の人がホテルに電話をかけています。何人でホテルに泊まるつもりですか。　そのホテルを予約することができましたか。"
   },
   {
     "id": 97,
@@ -8662,7 +8722,9 @@
     "orden": 97,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S16-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S16-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S16-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/32+Track+32.mp3",
+    "pregunta_primera_escucha": "お母さんは旅行に行く前に、子供に何を頼みましたか。"
   },
   {
     "id": 98,
@@ -8672,7 +8734,9 @@
     "orden": 98,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S16-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S16-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S16-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/33+Track+33.mp3",
+    "pregunta_primera_escucha": "学生は何を頼みましたか。どうするように言われましたか。"
   },
   {
     "id": 99,
@@ -8682,7 +8746,9 @@
     "orden": 99,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S17-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S17-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S17-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/34+Track+34.mp3",
+    "pregunta_primera_escucha": "学生は先生のところへ相談に行って、何を頼みましたか。先生はどうして怒ったのですか。"
   },
   {
     "id": 100,
@@ -8692,7 +8758,9 @@
     "orden": 100,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S17-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S17-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S17-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/35+Track+35.mp3",
+    "pregunta_primera_escucha": "女の人は体の調子が悪いので、相談にいきました。何の病気だと思いますか。"
   },
   {
     "id": 101,
@@ -8702,7 +8770,9 @@
     "orden": 101,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S18-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S18-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S18-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/36+Track+36.mp3",
+    "pregunta_primera_escucha": "男の人は店で何を注文しましたか。それはいつできますか。いくらですか。"
   },
   {
     "id": 102,
@@ -8712,7 +8782,9 @@
     "orden": 102,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S18-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S18-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S18-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/37+Track+37.mp3",
+    "pregunta_primera_escucha": "男の人はどうして銀行の機械をうまく使えなかったのですか。"
   },
   {
     "id": 103,
@@ -8722,7 +8794,9 @@
     "orden": 103,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S19-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S19-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S19-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/38+Track+38.mp3",
+    "pregunta_primera_escucha": "女の人は何を知らなかったんですか。結局、どうすることにしましたか。"
   },
   {
     "id": 104,
@@ -8732,7 +8806,9 @@
     "orden": 104,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S19-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S19-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S19-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/39+Track+39.mp3",
+    "pregunta_primera_escucha": "同僚の田中さんと木村さんは仕事の後でバーへ行きました。木村さんは何を心配しているのですか。"
   },
   {
     "id": 105,
@@ -8742,7 +8818,9 @@
     "orden": 105,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S20-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S20-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S20-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/40+Track+40.mp3",
+    "pregunta_primera_escucha": "新幹線の中で、女の人は男の人に声をかけられました。それはどうしてですか。男の人の指定席はどこですか。女の人の指定席はどこですか。"
   },
   {
     "id": 106,
@@ -8752,7 +8830,9 @@
     "orden": 106,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S20-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S20-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S20-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/41+Track+41.mp3",
+    "pregunta_primera_escucha": "男の人は何のために電話をかけましたか。"
   },
   {
     "id": 107,
@@ -8762,7 +8842,9 @@
     "orden": 107,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S21-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S21-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S21-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/42+Track+42.mp3",
+    "pregunta_primera_escucha": "二人はいつつりに出かけることにしましたか。女の人は何をすることになりましたか。男の人は何をすることになりましたか。"
   },
   {
     "id": 108,
@@ -8772,7 +8854,9 @@
     "orden": 108,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S21-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S21-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S21-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/43+Track+43.mp3",
+    "pregunta_primera_escucha": "女の人は夜遅くアパートのとなりに住む男の人の家をたずねました。何のためにたずねたのですか。その時、男の人は何をしていましたか。"
   },
   {
     "id": 109,
@@ -8782,7 +8866,9 @@
     "orden": 109,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S22-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S22-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S22-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/44+Track+44.mp3",
+    "pregunta_primera_escucha": "客は何と何をかいましたか。どちらも配達を頼みましたか。"
   },
   {
     "id": 110,
@@ -8792,7 +8878,9 @@
     "orden": 110,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S22-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S22-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S22-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/45+Track+45.mp3",
+    "pregunta_primera_escucha": "駅員はどんな乗客と話していますか。"
   },
   {
     "id": 111,
@@ -8802,7 +8890,9 @@
     "orden": 111,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S23-K1.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S23-K1.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S23-K1.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/46+Track+46.mp3",
+    "pregunta_primera_escucha": "二人は明日、何をすることになりましたか。"
   },
   {
     "id": 112,
@@ -8812,7 +8902,9 @@
     "orden": 112,
     "version": "v1",
     "audioUrl": "https://hablar.s3.us-east-1.amazonaws.com/kaiwa/NMK-S23-K2.mp3",
-    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S23-K2.srt"
+    "srtUrl": "https://hablar.s3.us-east-1.amazonaws.com/srt/NMK-S23-K2.srt",
+    "audio_primera_escucha_url": "https://hablar.s3.us-east-1.amazonaws.com/audio/47+Track+47.mp3",
+    "pregunta_primera_escucha": "お父さんが息子の大学生活について聞いています。どんな大学生活ですか。"
   },
   {
     "id": 116,
